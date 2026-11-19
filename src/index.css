@@ -11,77 +11,30 @@
   font-optical-sizing: auto;
   font-weight: 400;
   scroll-behavior: smooth;
-
   --paper: #F7F8FC;
   --paper-deep: #EDF1F9;
   --ink: #17243B;
   --ink-dark: #10192C;
   --ink-muted: #58657C;
-  --muted: #7D879A;
-  --blue: #4263EB;
-  --lime: #C9F36A;
-  --lime-deep: #a8cf41;
-  --accent-pale: #DCE5FC;
+  --stone: #EDF1F9;
+  --muted: #58657C;
   --line: #DDE3EE;
   --line-strong: #C8D2E3;
+  --blue: #4263EB;
+  --lime: #C9F36A;
+  --lime-deep: #A8CF41;
+  --accent-pale: #DCE5FC;
+  --content-width: 1160px;
 }
 
-*,
-*::before,
-*::after {
-  box-sizing: border-box;
-}
-
-html {
-  min-width: 320px;
-  scroll-behavior: smooth;
-  scroll-padding-top: 24px;
-}
-
-body {
-  min-width: 320px;
-  margin: 0;
-}
-
-body,
-button,
-input,
-textarea {
-  font-family: 'Manrope', Arial, sans-serif;
-}
-
-button,
-a,
-input,
-textarea {
-  -webkit-tap-highlight-color: transparent;
-}
-
-button,
-input,
-textarea {
-  font: inherit;
-}
-
-button,
-a {
-  color: inherit;
-}
-
-a {
-  text-decoration: none;
-}
-
-button {
-  cursor: pointer;
-}
-
-::selection {
-  color: white;
-  background: var(--blue);
-}
-
-:focus-visible {
-  outline: 2px solid var(--blue);
-  outline-offset: 3px;
-}
+*, *::before, *::after { box-sizing: border-box; }
+html { min-width: 320px; scroll-behavior: smooth; scroll-padding-top: 24px; }
+body { min-width: 320px; margin: 0; }
+body, button, input, textarea { font-family: 'Manrope', Arial, sans-serif; }
+button, a, input, textarea { -webkit-tap-highlight-color: transparent; }
+button, input, textarea { font: inherit; }
+button, a { color: inherit; }
+a { text-decoration: none; }
+button { cursor: pointer; }
+::selection { color: #FFFFFF; background: #4263EB; }
+:focus-visible { outline: 2px solid var(--blue); outline-offset: 3px; }
