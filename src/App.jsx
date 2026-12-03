@@ -3,6 +3,21 @@ import "./App.css"
 
 const projects = [
   {
+    slug: "kaffi",
+    name: "KAFFI",
+    type: "MY PROJECT",
+    kind: "Community initiative website",
+    summary: "A digital home for a community initiative supporting women, girls and families through dignity, care and practical support.",
+    description: "KAFFI is a community initiative focused on dignity, hope and compassion. The website introduces its mission and programmes, shares community updates and provides pathways for people to learn about the initiative, seek support, or get involved. The project is designed to support early outreach and partnership-building as KAFFI works towards its Nairobi pilot.",
+    role: "Initiative concept, website planning, design and development",
+    stack: ["React", "Vite", "JavaScript", "Supabase", "Cloudflare Pages"],
+    features: ["Programme information for Menstrual Dignity, Baby & Family Care, and Safe Space", "Events and community updates", "Gallery content management", "Staff and admin access management", "Contact and partnership pathways", "Responsive layouts and mobile-friendly experience"],
+    url: "https://kaffi-website.pages.dev/",
+    status: "Live website · Domain planned",
+    screenshot: "/images/projects/kaffi.webp",
+  },
+
+  {
     slug: "thafari",
     name: "Thafari",
     type: "MY PRODUCT",
@@ -157,7 +172,7 @@ function ProjectPreview({ project, large = false }) {
 }
 
 function OwnershipLabel({ type }) {
-  const variant = type === "MY PRODUCT" ? "ownership-own" : type === "CLIENT DEMO" ? "ownership-demo" : "ownership-client"
+  const variant = type === "MY PRODUCT" || type === "MY PROJECT" ? "ownership-own" : type === "CLIENT DEMO" ? "ownership-demo" : "ownership-client"
   return <span className={`ownership-label ${variant}`}>{type}</span>
 }
 
@@ -218,7 +233,7 @@ function WorkPage() {
 
 function ProjectDetailPage({ project }) {
   if (!project) return <NotFoundPage />
-  return <SiteLayout><main className="project-detail-page content-width"><Link to="/work" className="back-link">Back to selected work</Link><div className="project-detail-heading"><OwnershipLabel type={project.type} /><p className="project-kind">{project.kind}</p><h1>{project.name}</h1><p className="project-detail-lede">{project.summary}</p></div><ProjectPreview project={project} large />{project.gallery?.length > 0 && <section className="project-gallery" aria-label={`${project.name} additional website screenshots`}><p className="section-kicker">MORE OF THE EXPERIENCE</p><div className="project-gallery-grid">{project.gallery.map((image, index) => <img key={image} src={image} alt={`${project.name} website additional view ${index + 1}`} loading="lazy" />)}</div></section>}<div className="case-study-grid"><section><p className="section-kicker">OVERVIEW</p><h2>About the project</h2><p>{project.description}</p><p>The imagery above is taken from the live website and shows the project as visitors experience it.</p></section><aside><div className="case-study-fact"><span>PROJECT TYPE</span><strong>{project.type === "MY PRODUCT" ? "Independently owned product" : project.type === "CLIENT DEMO" ? "Client demonstration project" : "Client project"}</strong></div><div className="case-study-fact"><span>MY CONTRIBUTION</span><strong>{project.role}</strong></div><div className="case-study-fact"><span>STATUS</span><strong>{project.status}</strong></div><div className="case-study-fact"><span>TECHNOLOGIES</span><div className="stack-tags">{project.stack.map((item) => <span key={item}>{item}</span>)}</div></div>{project.url && <a className="button button-primary case-study-visit" href={project.url} target="_blank" rel="noopener noreferrer">Visit live project</a>}</aside></div><section className="case-study-features"><p className="section-kicker">SELECTED CAPABILITIES</p><h2>What it includes</h2><ul>{project.features.map((feature) => <li key={feature}>{feature}</li>)}</ul></section><div className="next-project-row"><Link to="/work" className="button button-secondary">Back to all projects</Link><Link to="/contact" className="button button-primary">Discuss a similar project</Link></div></main></SiteLayout>
+  return <SiteLayout><main className="project-detail-page content-width"><Link to="/work" className="back-link">Back to selected work</Link><div className="project-detail-heading"><OwnershipLabel type={project.type} /><p className="project-kind">{project.kind}</p><h1>{project.name}</h1><p className="project-detail-lede">{project.summary}</p></div><ProjectPreview project={project} large />{project.gallery?.length > 0 && <section className="project-gallery" aria-label={`${project.name} additional website screenshots`}><p className="section-kicker">MORE OF THE EXPERIENCE</p><div className="project-gallery-grid">{project.gallery.map((image, index) => <img key={image} src={image} alt={`${project.name} website additional view ${index + 1}`} loading="lazy" />)}</div></section>}<div className="case-study-grid"><section><p className="section-kicker">OVERVIEW</p><h2>About the project</h2><p>{project.description}</p><p>{project.screenshot ? "The imagery above is taken from the live website and shows the project as visitors experience it." : "A visual preview is shown here. A captured screenshot of the live website can be added to this case study later."}</p></section><aside><div className="case-study-fact"><span>PROJECT TYPE</span><strong>{project.type === "MY PRODUCT" || project.type === "MY PROJECT" ? "Independently developed project" : project.type === "CLIENT DEMO" ? "Client demonstration project" : "Client project"}</strong></div><div className="case-study-fact"><span>MY CONTRIBUTION</span><strong>{project.role}</strong></div><div className="case-study-fact"><span>STATUS</span><strong>{project.status}</strong></div><div className="case-study-fact"><span>TECHNOLOGIES</span><div className="stack-tags">{project.stack.map((item) => <span key={item}>{item}</span>)}</div></div>{project.url && <a className="button button-primary case-study-visit" href={project.url} target="_blank" rel="noopener noreferrer">Visit live project</a>}</aside></div><section className="case-study-features"><p className="section-kicker">SELECTED CAPABILITIES</p><h2>What it includes</h2><ul>{project.features.map((feature) => <li key={feature}>{feature}</li>)}</ul></section><div className="next-project-row"><Link to="/work" className="button button-secondary">Back to all projects</Link><Link to="/contact" className="button button-primary">Discuss a similar project</Link></div></main></SiteLayout>
 }
 
 function ServicesPage() {

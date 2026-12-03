@@ -1,4 +1,3 @@
-
 # Wangeci Kariuki — Web Developer
 
 A personal developer portfolio showcasing websites, web applications, client projects, services, and the technologies I use to build practical digital experiences.
@@ -28,11 +27,12 @@ The portfolio is designed to help potential clients and collaborators understand
 
 ### 💼 Project Portfolio
 
-Showcases a collection of independently developed products, client projects, and website demonstrations.
+Showcases a collection of independently developed products, community initiatives, client projects, and website demonstrations.
 
 Featured projects include:
 
 - **Thafari** — Full-stack safari booking platform
+- **KAFFI** — Community initiative website supporting dignity, hope, and compassion
 - **FSL Credit** — Financial services website
 - **Lumina Wax Bar** — Beauty and wellness website demo
 - **Social Alchemy** — Event curation and hosting website
@@ -52,7 +52,7 @@ Each project has its own dedicated page featuring:
 
 ### 🔎 Project Filtering
 
-Visitors can explore projects and filter the portfolio to distinguish independently developed products from client projects.
+Visitors can explore projects and filter the portfolio to distinguish independently developed products and initiatives from client projects.
 
 ### 🛠️ Services
 
@@ -149,6 +149,7 @@ wange-portfolio/
 │   ├── images/
 │   │   └── projects/
 │   │       ├── thafari.webp
+│   │       ├── kaffi.webp
 │   │       ├── fsl-credit.webp
 │   │       ├── fsl-credit-detail.webp
 │   │       ├── lumina-wax-bar.webp
@@ -244,6 +245,18 @@ npm run lint
 ```
 
 Runs ESLint to check the project for code quality issues.
+
+---
+
+## Recent Updates
+
+- Added KAFFI as an independently developed community initiative website project, including its mission, programmes, features, technology stack and current live link.
+- Replaced the timed, progress-bar carousel with a continuous horizontal project marquee.
+- The marquee loops through the four project previews without a loading/progress line.
+- Improved the mobile hero layout and kept project screenshots at their natural aspect ratio so the website captures are not cropped.
+- Simplified the three service-category labels on mobile.
+- Replaced plain technology-name tags with descriptive technology cards showing category, short mark and what each tool is used for.
+- Kept the existing React application, routes, project case studies, contact functionality, WhatsApp link and SEO setup.
 
 ---
 
