@@ -41,7 +41,7 @@ const projects = [
     role: "Website design and development",
     stack: ["React", "JavaScript", "CSS", "Cloudflare Pages"],
     features: ["Financial product and loan information", "Loan calculators and application journeys", "Frequently asked questions", "Impact information", "Careers and vacancy information"],
-    url: "fsl-credit.pages.dev",
+    url: "https://fsl-credit.pages.dev/",
     //url: "https://fslcredit.co.ke/",
     status: "Live client website",
     screenshot: "/images/projects/fsl-credit.webp",
